@@ -1,0 +1,52 @@
+{
+  "name": "forgetai",
+  "version": "0.1.0",
+  "description": "Memory with forgetting for AI applications. Memories decay, expire, and get pruned \u2014 just like human memory.",
+  "author": "Freedom Engineers <hello@freedomengineers.tech>",
+  "license": "MIT",
+  "homepage": "https://github.com/carsonlabs/forgetai-js",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/carsonlabs/forgetai-js.git"
+  },
+  "keywords": [
+    "ai",
+    "memory",
+    "forgetting",
+    "semantic",
+    "similarity",
+    "ttl",
+    "decay",
+    "llm",
+    "agent",
+    "rag",
+    "context"
+  ],
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "node --experimental-vm-modules node_modules/.bin/jest",
+    "prepublishOnly": "npm run build"
+  },
+  "devDependencies": {
+    "@jest/globals": "^29.7.0",
+    "@types/jest": "^29.5.12",
+    "@types/node": "^20.14.0",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.1.4",
+    "typescript": "^5.5.0"
+  }
+}
